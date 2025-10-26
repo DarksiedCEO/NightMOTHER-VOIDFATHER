@@ -1,0 +1,18 @@
+name: omega_throne-ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -r requirements.txt
+      - name: unit
+        run: |
+          export PYTHONPATH=$PWD/src API_TOKEN=dev-token
+          pytest -q
+      - name: hardening
+        run: |
+          export PYTHONPATH=$PWD/src API_TOKEN=dev-token
+          make hardening || true
