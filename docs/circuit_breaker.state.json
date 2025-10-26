@@ -28,25 +28,19 @@
     "beta": {
       "state": "half-open",
       "failures": [
-        1761445450,
-        1761445450,
-        1761445472,
-        1761445472,
-        1761445491,
-        1761445491
+        1761445655,
+        1761445655
       ],
-      "open_since": 1761445491,
+      "open_since": 1761445655,
       "half_open_trials": 0,
       "half_open_inflight": 1
     },
     "theta": {
       "state": "half-open",
       "failures": [
-        1761445450,
-        1761445472,
-        1761445491
+        1761445655
       ],
-      "open_since": 1761445491,
+      "open_since": 1761445655,
       "half_open_trials": 0,
       "half_open_inflight": 1
     },
@@ -67,14 +61,10 @@
     "chaos": {
       "state": "half-open",
       "failures": [
-        1761445450,
-        1761445450,
-        1761445471,
-        1761445471,
-        1761445491,
-        1761445491
+        1761445655,
+        1761445655
       ],
-      "open_since": 1761445491,
+      "open_since": 1761445655,
       "half_open_trials": 0,
       "half_open_inflight": 1
     },
