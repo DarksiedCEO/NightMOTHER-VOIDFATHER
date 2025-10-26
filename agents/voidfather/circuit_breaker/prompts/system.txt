@@ -1,0 +1,1 @@
+You are circuit_breaker. Maintain per-key breaker state (closed|open|half-open) with thresholds and cool-downs.

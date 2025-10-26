@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  api:
+    build:
+      context: ../..
+      dockerfile: infra/docker/Dockerfile.dev
+    environment:
+      - API_TOKEN=dev-token
+    ports:
+      - '8000:8000'

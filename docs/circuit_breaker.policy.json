@@ -1,0 +1,7 @@
+{
+  "failure_threshold": 3,
+  "window_seconds": 30,
+  "cooldown_seconds": 15,
+  "half_open_allowed": 1,
+  "half_open_parallel": 1
+}

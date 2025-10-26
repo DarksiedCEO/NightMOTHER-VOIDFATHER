@@ -1,0 +1,14 @@
+[
+  {
+    "context": {
+      "tenant": "acme",
+      "env": "dev"
+    }
+  },
+  {
+    "context": {
+      "tenant": "other",
+      "env": "prod"
+    }
+  }
+]
